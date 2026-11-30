@@ -13,4 +13,4 @@ manifest:
     pygments: pygments
     pytest: pytest
   pip_repository:
-    name: pypi
+    name: python_deps

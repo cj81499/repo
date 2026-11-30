@@ -1,3 +1,9 @@
+[project]
+name = "repo"
+version = "0.0.0"
+requires-python = ">=3.14,<3.15"
+dependencies = ["pytest>=9.1.1"]
+
 [tool.ruff]
 line-length = 120
 

@@ -1,6 +1,6 @@
 load("@gazelle//:def.bzl", "gazelle", "gazelle_binary")
-load("@pypi//:requirements.bzl", "all_whl_requirements")
-load("@rules_python//python:pip.bzl", "compile_pip_requirements")
+load("@python_deps//:requirements.bzl", "all_whl_requirements")
+load("@rules_python//python/uv:lock.bzl", "lock")
 load("@rules_python_gazelle_plugin//manifest:defs.bzl", "gazelle_python_manifest")
 load("@rules_python_gazelle_plugin//modules_mapping:def.bzl", "modules_mapping")
 
@@ -17,13 +17,10 @@ gazelle(
     gazelle = ":gazelle_multilang",
 )
 
-compile_pip_requirements(
-    name = "py_requirements",
-    src = "py_requirements.in",
-    extra_args = [
-        "--strip-extras",  # becoming the default in piptools compile v8.0.0
-    ],
-    requirements_txt = "py_requirements_lock.txt",
+lock(
+    name = "uv_lock",
+    srcs = ["pyproject.toml"],
+    out = "uv.lock",
 )
 
 modules_mapping(
@@ -42,7 +39,7 @@ modules_mapping(
 gazelle_python_manifest(
     name = "gazelle_python_manifest",
     modules_mapping = ":modules_map",
-    pip_repository_name = "pypi",
+    pip_repository_name = "python_deps",
     # We do not provide the requirements argument, so the integrity field is not
     # set in `gazelle_python.yaml`.
     # Pro: Fewer merge conflicts and dependabot can upgrade python deps.

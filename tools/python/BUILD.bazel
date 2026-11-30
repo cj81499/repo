@@ -4,5 +4,5 @@ py_test(
     name = "version_check_test",
     srcs = ["version_check_test.py"],
     data = ["//:MODULE.bazel"],
-    deps = ["@pypi//pytest"],
+    deps = ["@python_deps//pytest"],
 )
