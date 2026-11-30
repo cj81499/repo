@@ -32,22 +32,6 @@ Name: Original Anemone
 
 Package: com.cj81499.barelyrounded
 Version: 2.0.0
-Architecture: iphoneos-arm
-Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard
-Filename: ./debs/com.cj81499.barelyrounded-2.0.0-iphoneos-arm.deb
-Size: 3764
-MD5sum: b53ec94664bc6597eb3db47ffaf08c65
-SHA1: 839c45f0a043f8715af5745387762030102720be
-SHA256: 4061913cbe81065580a1e9b0421a674402816c79ab6efa48526876a534ae45ad
-Section: Themes
-Description: Barely Rounded Icon Mask
-Author: cj81499 <cjMakesIcons@gmail.com>
-Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.barelyrounded/
-Name: Barely Rounded Icon Mask
-
-Package: com.cj81499.barelyrounded
-Version: 2.0.0
 Architecture: iphoneos-arm64
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
 Depends: com.spark.snowboard
@@ -56,6 +40,22 @@ Size: 3796
 MD5sum: 2e039013ca286bc06dedc5b39fdf2638
 SHA1: c427f4461bc64ecc068d90213b63d7a83ac7bd88
 SHA256: 0fdee0a323f7a609b4ea9ab3a95dbd78be6e93df1744ccaea48a94686911472e
+Section: Themes
+Description: Barely Rounded Icon Mask
+Author: cj81499 <cjMakesIcons@gmail.com>
+Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.barelyrounded/
+Name: Barely Rounded Icon Mask
+
+Package: com.cj81499.barelyrounded
+Version: 2.0.0
+Architecture: iphoneos-arm
+Maintainer: cj81499 <cjMakesIcons@gmail.com>
+Depends: com.spark.snowboard
+Filename: ./debs/com.cj81499.barelyrounded-2.0.0-iphoneos-arm.deb
+Size: 3764
+MD5sum: b53ec94664bc6597eb3db47ffaf08c65
+SHA1: 839c45f0a043f8715af5745387762030102720be
+SHA256: 4061913cbe81065580a1e9b0421a674402816c79ab6efa48526876a534ae45ad
 Section: Themes
 Description: Barely Rounded Icon Mask
 Author: cj81499 <cjMakesIcons@gmail.com>
@@ -160,22 +160,6 @@ Name: cj Odin
 
 Package: com.cj81499.cjglyphs
 Version: 2.0.0
-Architecture: iphoneos-arm64
-Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard, com.tokems.glyphs
-Filename: ./debs/com.cj81499.cjglyphs-2.0.0-iphoneos-arm64.deb
-Size: 817652
-MD5sum: ca54502e2d06772d83251d3281a95314
-SHA1: 47a9b6be4e1048ce31f0b542ad69cec07c25494c
-SHA256: 247bf5aa3b571d65f09cb2a6a68621414ae39556a3122b255489bc06414a3351
-Section: Themes
-Description: cj's Glyphs
-Author: cj81499 <cjMakesIcons@gmail.com>
-Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjglyphs/
-Name: cjGlyphs
-
-Package: com.cj81499.cjglyphs
-Version: 2.0.0
 Architecture: iphoneos-arm
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
 Depends: com.spark.snowboard, com.tokems.glyphs
@@ -190,21 +174,21 @@ Author: cj81499 <cjMakesIcons@gmail.com>
 Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjglyphs/
 Name: cjGlyphs
 
-Package: com.cj81499.cjloader
+Package: com.cj81499.cjglyphs
 Version: 2.0.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard
-Filename: ./debs/com.cj81499.cjloader-2.0.0-iphoneos-arm.deb
-Size: 26956
-MD5sum: ce5ba4d048b68106ec0cf0b5d9369cd4
-SHA1: 945fc3da8d62f1e0bf4063426d803b4078b8a7c3
-SHA256: 395b84119719dd577d485f3b85af149cbc415a3cbfe8165b31ed8ac0054427ba
+Depends: com.spark.snowboard, com.tokems.glyphs
+Filename: ./debs/com.cj81499.cjglyphs-2.0.0-iphoneos-arm64.deb
+Size: 817652
+MD5sum: ca54502e2d06772d83251d3281a95314
+SHA1: 47a9b6be4e1048ce31f0b542ad69cec07c25494c
+SHA256: 247bf5aa3b571d65f09cb2a6a68621414ae39556a3122b255489bc06414a3351
 Section: Themes
-Description: cj's Loading Animations
+Description: cj's Glyphs
 Author: cj81499 <cjMakesIcons@gmail.com>
-Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjloader/
-Name: cjLoader
+Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjglyphs/
+Name: cjGlyphs
 
 Package: com.cj81499.cjloader
 Version: 2.0.0
@@ -216,6 +200,22 @@ Size: 26976
 MD5sum: 0e7bbe8f2515b3473126b61dd818b77b
 SHA1: 17fefa0b6ea8dc00e28c0feba046aa9e80e5db64
 SHA256: ac162a6cf7fb0e1dba9cb329c1ec971084a9ddd1470d2c828373c13e4b8085d5
+Section: Themes
+Description: cj's Loading Animations
+Author: cj81499 <cjMakesIcons@gmail.com>
+Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjloader/
+Name: cjLoader
+
+Package: com.cj81499.cjloader
+Version: 2.0.0
+Architecture: iphoneos-arm
+Maintainer: cj81499 <cjMakesIcons@gmail.com>
+Depends: com.spark.snowboard
+Filename: ./debs/com.cj81499.cjloader-2.0.0-iphoneos-arm.deb
+Size: 26956
+MD5sum: ce5ba4d048b68106ec0cf0b5d9369cd4
+SHA1: 945fc3da8d62f1e0bf4063426d803b4078b8a7c3
+SHA256: 395b84119719dd577d485f3b85af149cbc415a3cbfe8165b31ed8ac0054427ba
 Section: Themes
 Description: cj's Loading Animations
 Author: cj81499 <cjMakesIcons@gmail.com>
@@ -256,22 +256,6 @@ Name: cj Mandolino
 
 Package: com.cj81499.cjodin
 Version: 2.0.0
-Architecture: iphoneos-arm64
-Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard
-Filename: ./debs/com.cj81499.cjodin-2.0.0-iphoneos-arm64.deb
-Size: 4160
-MD5sum: 26259bc9cf5e5d8bab7d867755d8e777
-SHA1: dc145893f74e02740bd8c70d2043111e1ecf7110
-SHA256: 659859f1c4927e684382f7953c86f951cc0eac063f4f2f571db7c13fe5128922
-Section: Themes
-Description: cj's Odin Icons
-Author: cj81499 <cjMakesIcons@gmail.com>
-Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjodin/
-Name: cj Odin
-
-Package: com.cj81499.cjodin
-Version: 2.0.0
 Architecture: iphoneos-arm
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
 Depends: com.spark.snowboard
@@ -280,6 +264,22 @@ Size: 4140
 MD5sum: 08a84d747bb1d423ef76b037530375c4
 SHA1: 2317f559e9287db84af6bc40188a407552b568b3
 SHA256: 195bd6c86e08e29ebbbaf1ba39f8165e157ef9d666aa25d6bb254d3cbc30a9db
+Section: Themes
+Description: cj's Odin Icons
+Author: cj81499 <cjMakesIcons@gmail.com>
+Depiction: https://cj81499.github.io/repo/depictions/com.cj81499.cjodin/
+Name: cj Odin
+
+Package: com.cj81499.cjodin
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: cj81499 <cjMakesIcons@gmail.com>
+Depends: com.spark.snowboard
+Filename: ./debs/com.cj81499.cjodin-2.0.0-iphoneos-arm64.deb
+Size: 4160
+MD5sum: 26259bc9cf5e5d8bab7d867755d8e777
+SHA1: dc145893f74e02740bd8c70d2043111e1ecf7110
+SHA256: 659859f1c4927e684382f7953c86f951cc0eac063f4f2f571db7c13fe5128922
 Section: Themes
 Description: cj's Odin Icons
 Author: cj81499 <cjMakesIcons@gmail.com>
@@ -304,22 +304,6 @@ Name: Space BlueBerry
 
 Package: com.highdetalio.spaceblueberry
 Version: 2.0.0
-Architecture: iphoneos-arm64
-Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard
-Filename: ./debs/com.highdetalio.spaceblueberry-2.0.0-iphoneos-arm64.deb
-Size: 170376
-MD5sum: 86e867b7949155c86173de6f61c94a70
-SHA1: db1fb5e03dea9711eed84ae84fc082f63ead1d06
-SHA256: aaccb9ff7fa9d30481ccdea7735c4ba1ae2176811bee00d5739ac9d317cb2962
-Section: Themes
-Description: highdetalio's Space BlueBerry
-Author: highdetalio <gionata.bottari@gmail.com>
-Depiction: https://cj81499.github.io/repo/depictions/com.highdetalio.spaceblueberry/
-Name: Space BlueBerry
-
-Package: com.highdetalio.spaceblueberry
-Version: 2.0.0
 Architecture: iphoneos-arm
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
 Depends: com.spark.snowboard
@@ -328,6 +312,22 @@ Size: 170356
 MD5sum: ae25f38d3c96c9155c126e485866a403
 SHA1: f3efdf4aa349f1afe6bae9a878cf0b2385383a3b
 SHA256: 6003d3e971ea411b2d06b37601cd27b985e4949ae962293fc49fb1889090fbcd
+Section: Themes
+Description: highdetalio's Space BlueBerry
+Author: highdetalio <gionata.bottari@gmail.com>
+Depiction: https://cj81499.github.io/repo/depictions/com.highdetalio.spaceblueberry/
+Name: Space BlueBerry
+
+Package: com.highdetalio.spaceblueberry
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: cj81499 <cjMakesIcons@gmail.com>
+Depends: com.spark.snowboard
+Filename: ./debs/com.highdetalio.spaceblueberry-2.0.0-iphoneos-arm64.deb
+Size: 170376
+MD5sum: 86e867b7949155c86173de6f61c94a70
+SHA1: db1fb5e03dea9711eed84ae84fc082f63ead1d06
+SHA256: aaccb9ff7fa9d30481ccdea7735c4ba1ae2176811bee00d5739ac9d317cb2962
 Section: Themes
 Description: highdetalio's Space BlueBerry
 Author: highdetalio <gionata.bottari@gmail.com>
@@ -352,22 +352,6 @@ Name: Mandolino
 
 Package: com.jacopoiuytr.mandolino
 Version: 2.0.0
-Architecture: iphoneos-arm64
-Maintainer: cj81499 <cjMakesIcons@gmail.com>
-Depends: com.spark.snowboard
-Filename: ./debs/com.jacopoiuytr.mandolino-2.0.0-iphoneos-arm64.deb
-Size: 141868
-MD5sum: 963582d067bbaf4d3847f3ab788561f9
-SHA1: 98be6a8fbaaeff0615090a1243b77df02a632dcf
-SHA256: f57999dac07cab846da0ffd17f1b6aa4513464163669381e31e572acd10e267d
-Section: Themes
-Description: jacopoiuytr's Mandolino
-Author: jacopoiuytr <jacopocastagno@hotmail.it>
-Depiction: https://cj81499.github.io/repo/depictions/com.jacopoiuytr.mandolino/
-Name: Mandolino
-
-Package: com.jacopoiuytr.mandolino
-Version: 2.0.0
 Architecture: iphoneos-arm
 Maintainer: cj81499 <cjMakesIcons@gmail.com>
 Depends: com.spark.snowboard
@@ -376,6 +360,22 @@ Size: 141832
 MD5sum: c95c74b5a56439e2bb2a395169a094a8
 SHA1: 2bd42b537f2b4beafecbbe2ed29091fc4a42d68b
 SHA256: 9572a1b849279c66d2172abca113e67a03fb2b77c76d9491fe6d67bcbdb66acb
+Section: Themes
+Description: jacopoiuytr's Mandolino
+Author: jacopoiuytr <jacopocastagno@hotmail.it>
+Depiction: https://cj81499.github.io/repo/depictions/com.jacopoiuytr.mandolino/
+Name: Mandolino
+
+Package: com.jacopoiuytr.mandolino
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: cj81499 <cjMakesIcons@gmail.com>
+Depends: com.spark.snowboard
+Filename: ./debs/com.jacopoiuytr.mandolino-2.0.0-iphoneos-arm64.deb
+Size: 141868
+MD5sum: 963582d067bbaf4d3847f3ab788561f9
+SHA1: 98be6a8fbaaeff0615090a1243b77df02a632dcf
+SHA256: f57999dac07cab846da0ffd17f1b6aa4513464163669381e31e572acd10e267d
 Section: Themes
 Description: jacopoiuytr's Mandolino
 Author: jacopoiuytr <jacopocastagno@hotmail.it>
