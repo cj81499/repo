@@ -2,7 +2,7 @@ name: Renovate
 
 on:
   schedule:
-    - cron: "23 8 * * 1"
+    - cron: "0 8 * * 1"
       timezone: "America/New_York"
   workflow_dispatch:
 
