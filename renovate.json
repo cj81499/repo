@@ -3,7 +3,16 @@
   "extends": ["config:recommended"],
   "branchPrefix": "deps/",
   "dependencyDashboard": true,
-  "enabledManagers": ["bazel-module", "bazelisk", "bundler", "pep621"],
+  "enabledManagers": ["bazel-module", "bazelisk", "bundler", "custom.regex", "pep621"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^\\.github\\/workflows\\/renovate\\.yml$/"],
+      "matchStrings": [
+        "RENOVATE_VERSION:[ \\t]*(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)"
+      ]
+    }
+  ],
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["* 8 * * 1"]
