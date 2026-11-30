@@ -5,6 +5,14 @@ on:
     - cron: "0 8 * * 1"
       timezone: "America/New_York"
   workflow_dispatch:
+  issues:
+    types: [edited]
+  pull_request:
+    types: [closed]
+
+concurrency:
+  group: renovate-${{ github.repository }}
+  cancel-in-progress: false
 
 env:
   RENOVATE_VERSION: 45.4.0 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
@@ -13,6 +21,24 @@ permissions: {}
 
 jobs:
   renovate:
+    # Renovate may edit this issue itself. Skip bot edits so a future App token
+    # does not start Renovate again from its own dashboard update.
+    if: >-
+      github.event_name == 'schedule' ||
+      github.event_name == 'workflow_dispatch' ||
+      (
+        github.event_name == 'issues' &&
+        github.event.action == 'edited' &&
+        github.event.issue.title == 'Dependency Dashboard' &&
+        contains(github.event.issue.body, 'docs.renovatebot.com/key-concepts/dashboard') &&
+        github.event.sender.type != 'Bot'
+      ) ||
+      (
+        github.event_name == 'pull_request' &&
+        github.event.action == 'closed' &&
+        github.event.pull_request.merged == true &&
+        startsWith(github.event.pull_request.head.ref, 'deps/')
+      )
     runs-on: ubuntu-latest
     permissions:
       contents: write
