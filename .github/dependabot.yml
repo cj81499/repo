@@ -2,33 +2,9 @@
 
 version: 2
 updates:
+  # Renovate handles Bazel, uv, and Bundler. Dependabot remains on GitHub
+  # Actions until Renovate has a token with workflow-file write access.
   - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    cooldown:
-      default-days: 7
-
-  # Not working. See: https://github.com/dependabot/dependabot-core/issues/13880
-  # - package-ecosystem: "bazel" # zizmor: ignore[dependabot-cooldown] bazel ecosystem does not support
-  #   directory: "/"
-  #   schedule:
-  #     interval: "weekly"
-  #   groups:
-  #     rules-python:
-  #       patterns:
-  #         - "rules_python*"
-  #   # cooldown:
-  #   #   default-days: 7
-
-  - package-ecosystem: "uv"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    cooldown:
-      default-days: 7
-
-  - package-ecosystem: "bundler"
     directory: "/"
     schedule:
       interval: "weekly"

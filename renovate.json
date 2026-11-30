@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "branchPrefix": "deps/",
+  "dependencyDashboard": true,
+  "enabledManagers": ["bazel-module", "bazelisk", "bundler", "pep621"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 6am on monday"]
+  },
+  "schedule": ["before 6am on monday"],
+  "timezone": "America/New_York"
+}
