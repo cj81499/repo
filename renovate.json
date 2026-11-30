@@ -3,6 +3,19 @@
   "extends": ["config:recommended"],
   "branchPrefix": "deps/",
   "dependencyDashboard": { "enabled": true },
+  "minimumReleaseAge": "7 days",
+  "packageRules": [
+    {
+      "description": "Bazel module registry has no release timestamps, so leave its updates unblocked",
+      "matchManagers": ["bazel-module"],
+      "minimumReleaseAge": null
+    },
+    {
+      "description": "Python version datasource has no release timestamps, so leave its updates unblocked",
+      "matchDatasources": ["python-version"],
+      "minimumReleaseAge": null
+    }
+  ],
   "enabledManagers": ["bazel-module", "bazelisk", "bundler", "custom.regex", "pep621"],
   "customManagers": [
     {
