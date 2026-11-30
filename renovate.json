@@ -8,6 +8,5 @@
     "enabled": true,
     "schedule": ["* 8 * * 1"]
   },
-  "schedule": ["* 8 * * 1"],
   "timezone": "America/New_York"
 }
