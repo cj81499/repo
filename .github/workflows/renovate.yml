@@ -1,0 +1,35 @@
+name: Renovate
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+      timezone: "America/New_York"
+  workflow_dispatch:
+
+env:
+  RENOVATE_VERSION: 45.4.0 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
+
+permissions: {}
+
+jobs:
+  renovate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Run Renovate
+        uses: renovatebot/github-action@266fef21329c44765ad42f9dea1f01f5d2d91084 # v46.3.13
+        with:
+          configurationFile: .github/renovate-global.js
+          renovate-version: ${{ env.RENOVATE_VERSION }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+        # Follow-up: use a GitHub App token with workflow-file write permission
+        # to let Renovate update GitHub Actions and run CI on its PRs without
+        # manual approval. Dependabot currently handles GitHub Actions updates.

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "branchPrefix": "deps/",
+  "dependencyDashboard": { "enabled": true },
+  "enabledManagers": ["bazel-module", "bazelisk", "bundler", "custom.regex", "pep621"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^\\.github\\/workflows\\/renovate\\.yml$/",
+        "/^\\.github\\/workflows\\/ci\\.yml$/"
+      ],
+      "matchStrings": [
+        "RENOVATE_VERSION:[ \\t]*(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)",
+        "image:[ \\t]*ghcr\\.io/renovatebot/renovate:(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)"
+      ]
+    }
+  ],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* 8 * * 1"]
+  },
+  "timezone": "America/New_York"
+}
