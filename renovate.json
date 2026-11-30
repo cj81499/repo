@@ -7,9 +7,13 @@
   "customManagers": [
     {
       "customType": "regex",
-      "managerFilePatterns": ["/^\\.github\\/workflows\\/renovate\\.yml$/"],
+      "managerFilePatterns": [
+        "/^\\.github\\/workflows\\/renovate\\.yml$/",
+        "/^\\.github\\/workflows\\/ci\\.yml$/"
+      ],
       "matchStrings": [
-        "RENOVATE_VERSION:[ \\t]*(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)"
+        "RENOVATE_VERSION:[ \\t]*(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)",
+        "image:[ \\t]*ghcr\\.io/renovatebot/renovate:(?<currentValue>\\S+)[ \\t]+# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)"
       ]
     }
   ],
