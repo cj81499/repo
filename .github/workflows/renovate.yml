@@ -44,8 +44,6 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-      # Allow Renovate to push workflow-file changes (e.g. its own self-update branch).
-      workflows: write
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -58,6 +56,6 @@ jobs:
           configurationFile: .github/renovate-global.js
           renovate-version: ${{ env.RENOVATE_VERSION }}
           token: ${{ secrets.GITHUB_TOKEN }}
-        # workflows: write covers pushing workflow files, so the self-update branch
-        # can be pushed. A GitHub App token is still needed to trigger CI on those
-        # PRs without manual approval.
+        # Follow-up: use a GitHub App token with workflow-file write permission
+        # to let Renovate update GitHub Actions and run CI on its PRs without
+        # manual approval. Dependabot currently handles GitHub Actions updates.
